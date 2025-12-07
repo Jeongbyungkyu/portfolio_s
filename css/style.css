@@ -418,39 +418,152 @@ a:focus {
 /* Portfolio */
 .portfolio-filter {
     padding: 0;
-    margin: 0 0 30px 0;
+    margin: 0 0 40px 0;
     list-style: none;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 10px; /* Space between buttons */
+    gap: 15px;
 }
 
 .portfolio-filter li {
-    padding: 8px 20px;
-    background: transparent;
-    border: 1px solid #ddd;
-    border-radius: 30px;
-    color: #666;
+    padding: 10px 25px;
+    background: #f8f9fa;
+    border: none;
+    border-radius: 50px;
+    color: #555;
     font-weight: 600;
-    font-size: 14px;
+    font-size: 15px;
     cursor: pointer;
-    transition: .3s;
-    margin: 0; /* Margin handled by gap */
-    white-space: nowrap; /* Prevent text breaking inside button */
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
 }
 
 .portfolio-filter li:hover,
 .portfolio-filter li.filter-active {
     background: #FF4757;
     color: #fff;
-    border-color: #FF4757;
+    box-shadow: 0 5px 15px rgba(255, 71, 87, 0.3);
+    transform: translateY(-2px);
+}
+
+.portfolio-item {
+    margin-bottom: 30px;
 }
 
 .portfolio-wrap {
-    border-radius: 10px;
+    position: relative;
+    border-radius: 15px;
     overflow: hidden;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    background: #fff;
+    transition: all 0.4s ease;
+}
+
+.portfolio-wrap:hover {
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    transform: translateY(-10px);
+}
+
+.portfolio-wrap figure {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+    padding-bottom: 75%; /* 4:3 Aspect Ratio for consistent height */
+    height: 0;
+    background: #000;
+}
+
+.portfolio-wrap img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    opacity: 1;
+}
+
+.portfolio-wrap:hover img {
+    transform: scale(1.1);
+    opacity: 0.6; /* Dim image on hover */
+}
+
+/* Hover Overlay Items */
+.portfolio-wrap .link-preview,
+.portfolio-wrap .link-details {
+    position: absolute;
+    top: 40%; /* Slightly above center to make room for title */
+    width: 45px;
+    height: 45px;
+    line-height: 45px;
+    text-align: center;
+    background: #fff;
+    color: #333;
+    border-radius: 50%;
+    z-index: 10;
+    opacity: 0;
+    transition: all 0.3s ease;
+    font-size: 18px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.portfolio-wrap .link-preview {
+    left: calc(50% - 30px);
+    transform: translate(-50%, 20px);
+}
+
+.portfolio-wrap .link-details {
+    left: calc(50% + 30px);
+    transform: translate(-50%, 20px);
+}
+
+.portfolio-wrap:hover .link-preview,
+.portfolio-wrap:hover .link-details {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+}
+
+.portfolio-wrap .link-preview:hover,
+.portfolio-wrap .link-details:hover {
+    background: #FF4757;
+    color: #fff;
+}
+
+.portfolio-title {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    margin: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    z-index: 5;
+    transform: translateY(100%); /* Hidden initially */
+    transition: all 0.4s ease;
+    text-align: center;
+}
+
+.portfolio-wrap:hover .portfolio-title {
+    transform: translateY(0);
+}
+
+.portfolio-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 0;
+}
+
+.portfolio-title span {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: #FF4757;
+    margin-top: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
 }
 
 /* Contact */
