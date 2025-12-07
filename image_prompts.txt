@@ -1,0 +1,50 @@
+# 이미지 생성 프롬프트 (Midjourney / Stable Diffusion 용)
+
+포트폴리오 사이트의 퀄리티를 높이기 위해 필요한 이미지들의 프롬프트입니다.
+AI 이미지 생성 툴(Midjourney, Stable Diffusion, DALL-E 3 등)에 아래 영문 프롬프트를 입력하여 사용하세요.
+
+---
+
+## 1. 사이드바 프로필 사진 (작은 원형/사각형)
+**설명:** 사이드바 상단에 들어갈 신뢰감 있는 얼굴 위주의 증명사진 느낌입니다.
+**Prompt:**
+> Professional headshot of a handsome Korean male web developer, around 30 years old, wearing a dark navy suit and white shirt, gentle and confident smile, looking directly at the camera, dark grey studio background, soft dramatic lighting, high quality, 8k, sharp focus --ar 1:1
+
+## 2. 메인 섹션 전신/반신 사진 (우측 큰 이미지)
+**설명:** 메인 화면 우측에 배치할 자신감 넘치는 반신/전신 사진입니다.
+**Prompt:**
+> Waist-up portrait of a professional Korean man, smart casual attire, navy blazer with grey t-shirt, arms crossed, confident and friendly smile, standing against a clean bright white wall, soft natural lighting coming from the side, modern minimalist style, ultra-realistic, 4k resolution --ar 4:5
+
+## 3. 소개(About) 섹션 이미지
+**설명:** 일하는 모습이나 자연스러운 스냅샷 느낌입니다.
+**Prompt:**
+> A photo of a focused Korean male developer working on a laptop in a modern bright minimalist office, glass walls, blurred background, wearing casual shirt, natural lighting, side profile view, professional atmosphere, high resolution --ar 16:9
+
+## 4. 배경용 추상 이미지 (선택사항)
+**설명:** 너무 밋밋할 때 사용할 수 있는 은은한 텍스처입니다. (현재 디자인은 단색이 어울리지만 필요시 사용)
+**Prompt:**
+> Minimalist abstract geometric background, yellow and white color palette, soft shadows, 3d render, clean and modern, high quality --ar 16:9
+
+---
+## 5. 포트폴리오 프로젝트 썸네일 (Portfolio Section)
+각 프로젝트의 성격에 맞는 고퀄리티 목업(Mockup) 이미지 프롬프트입니다.
+
+### A. 이커머스 웹사이트 (Web Design)
+**설명:** 깔끔한 패션/쇼핑몰 웹사이트가 모니터 화면에 띄워진 모습
+**Prompt:**
+> Modern fashion e-commerce website interface design displayed on a sleek laptop screen, minimalist UI, white and black color scheme, high quality product photos, clean layout, isometric view, 3d mockup style, dribbble trend, soft lighting, 4k --ar 4:3
+
+### B. 모바일 앱 디자인 (App Development)
+**설명:** 스마트폰 화면에 띄워진 세련된 앱 인터페이스
+**Prompt:**
+> Modern mobile app interface design on iPhone 15 Pro mockup, productivity dashboard app, dark mode, colorful charts and graphs, clean glassmorphism UI, floating screens, high tech vibe, studio lighting, high resolution, behance style --ar 4:3
+
+### C. 넷플릭스 클론 코딩 (Clone Coding)
+**설명:** 영화 스트리밍 서비스 느낌의 어두운 UI 화면
+**Prompt:**
+> Movie streaming service web interface design, dark theme with red accents, movie thumbnails grid, hero banner with dramatic movie poster, displayed on a computer monitor, cinematic lighting, professional UI design, 8k --ar 4:3
+
+### D. 기업 랜딩 페이지 (Corporate Web)
+**설명:** 신뢰감을 주는 파란색 톤의 기업 홈페이지 디자인
+**Prompt:**
+> Corporate landing page web design, professional blue and white color palette, clean typography, modern business illustration, hero section with "Learn More" button, isometric laptop mockup, clean background, sharp focus, high end design --ar 4:3
